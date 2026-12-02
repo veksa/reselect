@@ -1,5 +1,5 @@
 {
-  "name": "reselect",
+  "name": "@veksa/reselect",
   "version": "5.3.0",
   "description": "Selectors for Redux.",
   "main": "./dist/cjs/index.js",
